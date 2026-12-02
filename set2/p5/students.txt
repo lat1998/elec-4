@@ -1,0 +1,6 @@
+["M01", "Jack Lopez", "IV-BSIT C", 82.0]
+["M02", "Kate Mendoza", "IV-BSIT C", 83.0]
+["M03", "Leo Torres", "IV-BSIT C", 84.0]
+["M04", "Mia Aquino", "IV-BSIT C", 85.0]
+["M05", "Noel Rivera", "IV-BSIT C", 86.0]
+["M06", "Manuelito Latiza", "IV-BSIT-D", 90.0]
