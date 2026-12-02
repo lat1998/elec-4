@@ -1,0 +1,5 @@
+Full name: Marvin [ADD YOUR FULL NAME]
+Section: IV-BSIT C
+Course: ELEC 4 - Python Programming
+Repository: [ADD PUBLIC REPOSITORY URL]
+Merged PR: [ADD MERGED PR URL]
